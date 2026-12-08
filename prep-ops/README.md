@@ -86,12 +86,17 @@ make eval       # Evaluate current config
 make eval-tune  # Run full 18-config grid and print before/after recall comparison
 ```
 
-> **Note:** Populate the table below with the output printed by `make eval-tune` on your machine (`eval_results/<timestamp>_tune.json`):
+Measured on the 15-question benchmark (`eval_results/20261208T185416Z_tune.json`, Qdrant `prep-ops-qdrant` + `all-MiniLM-L6-v2` + `Qdrant/bm25`):
 
 | Chunk Size | Overlap | Mode | Top-1 Recall | Top-3 Recall | Top-5 Recall | Keyword Hit | Avg Latency |
 |---|---|---|---|---|---|---|---|
-| 512 | 0% | dense (baseline) | _run `make eval-tune`_ | _—_ | _—_ | _—_ | _—_ |
-| 512 | 10% | hybrid (default) | _run `make eval-tune`_ | _—_ | _—_ | _—_ | _—_ |
+| 256 | 10% | dense | 80.0% | 86.7% | 100.0% | 97.8% | 19.3 ms |
+| 512 | 0% | dense (baseline) | 73.3% | 100.0% | 100.0% | 100.0% | 23.1 ms |
+| 256 | 10% | hybrid | 93.3% | 100.0% | 100.0% | 100.0% | 21.0 ms |
+| **512** | **10%** | **hybrid (default)** | **93.3%** | **100.0%** | **100.0%** | **100.0%** | **22.0 ms** |
+| 768 | 10% | hybrid | 93.3% | 100.0% | 100.0% | 100.0% | 17.7 ms |
+
+**Key takeaway:** Switching from dense-only to **hybrid (dense + BM25 RRF)** boosted **Top-1 recall from 73.3% to 93.3%** at `512` tokens (and improved **Top-3 recall from 86.7% to 100.0%** at `256` tokens). We keep `512` + `10%` overlap + `hybrid` as the default because `768` collapses medium-length docs into single chunks on small corpora, whereas `512` preserves section granularity for longer PDFs with identical 93.3% Top-1 / 100.0% Top-3 recall at ~22 ms.
 
 ---
 
