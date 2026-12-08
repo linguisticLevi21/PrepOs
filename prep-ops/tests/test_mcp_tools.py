@@ -54,7 +54,7 @@ def test_add_application_success_and_validation() -> None:
 
     empty_company = add(company="  ", role="SDE-1")
     assert empty_company["ok"] is False
-    assert "Company" in empty_company["error"]
+    assert "company" in empty_company["error"].lower()
 
 
 def test_update_application_status() -> None:

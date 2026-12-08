@@ -2,6 +2,12 @@
 
 import inspect
 import os
+import sys
+from pathlib import Path
+
+_PROJECT_ROOT = str(Path(__file__).resolve().parents[2])
+if _PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, _PROJECT_ROOT)
 
 # Prevent third-party banners/progress bars from polluting stdio JSON-RPC transport.
 os.environ.setdefault("FASTMCP_SHOW_SERVER_BANNER", "false")
