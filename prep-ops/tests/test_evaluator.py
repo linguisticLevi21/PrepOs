@@ -8,8 +8,6 @@ from qdrant_client import QdrantClient
 from app.rag.evaluator import (
     DEFAULT_DOCS_PATH,
     DEFAULT_EVAL_PATH,
-    EvalConfig,
-    evaluate_config,
     format_single_eval_table,
     format_tuning_table,
     load_eval_set,

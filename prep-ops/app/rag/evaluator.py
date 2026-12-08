@@ -255,7 +255,10 @@ def format_single_eval_table(eval_result: dict[str, Any]) -> str:
 def format_tuning_table(grid_result: dict[str, Any]) -> str:
     """Format grid search comparison table and recommendation."""
     lines = [
-        f"{'Chunk':<6} {'Ovlp':<6} {'Mode':<8} {'Top-1':<7} {'Top-3':<7} {'Top-5':<7} {'KW Hit':<7} {'Latency':<9}",
+        (
+            f"{'Chunk':<6} {'Ovlp':<6} {'Mode':<8} "
+            f"{'Top-1':<7} {'Top-3':<7} {'Top-5':<7} {'KW Hit':<7} {'Latency':<9}"
+        ),
         "-" * 66,
     ]
     for run in grid_result["runs"]:
@@ -305,7 +308,11 @@ def format_tuning_table(grid_result: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
-def save_eval_output(payload: dict[str, Any], output_dir: Path = DEFAULT_OUTPUT_DIR, suffix: str = "") -> Path:
+def save_eval_output(
+    payload: dict[str, Any],
+    output_dir: Path = DEFAULT_OUTPUT_DIR,
+    suffix: str = "",
+) -> Path:
     """Save evaluation JSON report to eval_results/<timestamp>.json."""
     output_dir.mkdir(parents=True, exist_ok=True)
     ts = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
