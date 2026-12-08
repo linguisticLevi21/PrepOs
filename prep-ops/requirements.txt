@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+fastmcp
+qdrant-client
+fastembed
+sentence-transformers
+pypdf
+pdfplumber
+python-dotenv
+pydantic
+pytest

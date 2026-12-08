@@ -1,0 +1,77 @@
+[
+  {
+    "question": "What programming languages are required for Google's SDE Intern role?",
+    "expected_source_file": "jd_google_sde_intern.md",
+    "expected_keywords": ["C++", "Java", "Python", "Go"]
+  },
+  {
+    "question": "How long is the Google Software Engineering Internship and what happens after technical interviews?",
+    "expected_source_file": "jd_google_sde_intern.md",
+    "expected_keywords": ["10 to 12 week", "Host Matching", "Online Coding Assessment"]
+  },
+  {
+    "question": "What preferred qualifications does Google look for in SDE interns?",
+    "expected_source_file": "jd_google_sde_intern.md",
+    "expected_keywords": ["Unix/Linux", "Git", "distributed systems"]
+  },
+  {
+    "question": "What databases and backend technologies are used by Atlassian SDE-1 engineers?",
+    "expected_source_file": "jd_atlassian_sde1.md",
+    "expected_keywords": ["PostgreSQL", "DynamoDB", "Redis", "REST/GraphQL"]
+  },
+  {
+    "question": "What are Atlassian's five core company values?",
+    "expected_source_file": "jd_atlassian_sde1.md",
+    "expected_keywords": ["Open Company", "Heart and Balance", "Play as a Team"]
+  },
+  {
+    "question": "Describe the Atlassian SDE-1 HackerRank OA and LLD interview loop.",
+    "expected_source_file": "jd_atlassian_sde1.md",
+    "expected_keywords": ["HackerRank", "Rate Limiter", "SOLID"]
+  },
+  {
+    "question": "What coding problems were asked in the Amazon 2026 Online Assessment?",
+    "expected_source_file": "exp_amazon_oa_2026.md",
+    "expected_keywords": ["package weights", "3D BFS", "two pointers"]
+  },
+  {
+    "question": "What did Amazon ask in Technical Interview Round 1 and Round 2?",
+    "expected_source_file": "exp_amazon_oa_2026.md",
+    "expected_keywords": ["Top K Frequent", "LRU Cache", "Course Schedule II"]
+  },
+  {
+    "question": "Which Amazon Leadership Principles showed up in the Work Style Assessment and interviews?",
+    "expected_source_file": "exp_amazon_oa_2026.md",
+    "expected_keywords": ["Customer Obsession", "Ownership", "Dive Deep", "STAR"]
+  },
+  {
+    "question": "What problems were in Microsoft's Codility Online Assessment?",
+    "expected_source_file": "exp_microsoft_interview_2026.md",
+    "expected_keywords": ["Codility", "character frequencies", "Bitmask backtracking"]
+  },
+  {
+    "question": "What was asked in Microsoft Round 1 DSA and CS fundamentals?",
+    "expected_source_file": "exp_microsoft_interview_2026.md",
+    "expected_keywords": ["Serialize and Deserialize", "Trie", "Virtual Memory"]
+  },
+  {
+    "question": "How did the candidate design the Parking Lot in Microsoft Round 2 LLD?",
+    "expected_source_file": "exp_microsoft_interview_2026.md",
+    "expected_keywords": ["ParkingLot", "Strategy pattern", "concurrency"]
+  },
+  {
+    "question": "What is the trick for exact K distinct elements in a sliding window?",
+    "expected_source_file": "oa_notes_dsa_patterns.md",
+    "expected_keywords": ["atMost(K)", "Sliding Window", "contiguous"]
+  },
+  {
+    "question": "When should I use Binary Search on Answer and what template tip helps?",
+    "expected_source_file": "oa_notes_dsa_patterns.md",
+    "expected_keywords": ["Koko Eating Bananas", "Aggressive Cows", "ans = mid"]
+  },
+  {
+    "question": "How do you choose between BFS, Kahn's algorithm, Dijkstra, and Union-Find for graphs?",
+    "expected_source_file": "oa_notes_dsa_patterns.md",
+    "expected_keywords": ["Kahn's algorithm", "Dijkstra", "Union-Find"]
+  }
+]

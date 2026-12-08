@@ -1,0 +1,9 @@
+venv/
+.venv/
+.env
+data/prep_ops.db
+qdrant_storage/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
